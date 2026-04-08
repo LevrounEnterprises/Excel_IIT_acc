@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f9f9ff;
+  --on-background: #1a1c20;
+  --primary: #002a58;
+  --primary-container: #004080;
+  --on-primary: #ffffff;
+  --secondary: #7b5800;
+  --secondary-container: #fdc34d;
+  --on-secondary: #ffffff;
+  --tertiary: #002c54;
+  --on-tertiary: #ffffff;
+  --surface: #f9f9ff;
+  --on-surface: #1a1c20;
+  --surface-container-low: #f3f3f9;
+  --surface-container-high: #e8e8ee;
+  --surface-container-highest: #e2e2e8;
+  --surface-container-lowest: #ffffff;
+  --outline-variant: #c3c6d2;
+  --error: #ba1a1a;
+  --on-error: #ffffff;
+
+  --font-manrope: var(--font-manrope);
+  --font-inter: var(--font-inter);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-on-background: var(--on-background);
+  --color-primary: var(--primary);
+  --color-primary-container: var(--primary-container);
+  --color-on-primary: var(--on-primary);
+  --color-secondary: var(--secondary);
+  --color-secondary-container: var(--secondary-container);
+  --color-on-secondary: var(--on-secondary);
+  --color-tertiary: var(--tertiary);
+  --color-on-tertiary: var(--on-tertiary);
+  --color-surface: var(--surface);
+  --color-on-surface: var(--on-surface);
+  --color-surface-container-low: var(--surface-container-low);
+  --color-surface-container-high: var(--surface-container-high);
+  --color-surface-container-highest: var(--surface-container-highest);
+  --color-surface-container-lowest: var(--surface-container-lowest);
+  --color-outline-variant: var(--outline-variant);
+
+  --font-headline: var(--font-manrope);
+  --font-body: var(--font-inter);
+
+  --shadow-ambient: 0 12px 32px -4px rgba(26, 28, 32, 0.06);
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-body;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+}
+
+@layer utilities {
+  .glass-nav {
+    @apply bg-white/80 backdrop-blur-md;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .ambient-shadow {
+    box-shadow: var(--shadow-ambient);
+  }
+
+  .ghost-border {
+    border: 1px solid rgba(195, 198, 210, 0.2);
+  }
+
+  /* Manual Animation System */
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), 
+                transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: opacity, transform;
+  }
+
+  .reveal-left {
+    opacity: 0;
+    transform: translateX(-50px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), 
+                transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: opacity, transform;
+  }
+
+  .reveal-right {
+    opacity: 0;
+    transform: translateX(50px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), 
+                transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: opacity, transform;
+  }
+
+  .reveal-scale {
+    opacity: 0;
+    transform: scale(0.9);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), 
+                transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: opacity, transform;
+  }
+
+  .reveal.active, 
+  .reveal-left.active, 
+  .reveal-right.active, 
+  .reveal-scale.active {
+    opacity: 1;
+    transform: translateY(0) translateX(0) scale(1);
+  }
+
+  /* Stagger Delays */
+  .delay-100 { transition-delay: 100ms; }
+  .delay-200 { transition-delay: 200ms; }
+  .delay-300 { transition-delay: 300ms; }
+  .delay-400 { transition-delay: 400ms; }
+  .delay-500 { transition-delay: 500ms; }
+
+  /* Premium Transitions */
+  .hover-scale {
+    transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  .hover-scale:hover {
+    transform: scale(1.05);
+  }
+
+  /* Custom Scrollbar for Premium Feel */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--surface);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--outline-variant);
+    border-radius: 999px;
+    border: 3px solid var(--surface);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--primary);
+  }
+}

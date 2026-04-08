@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Excel IIT Academy | Premier JEE &amp; NEET Coaching Coimbatore</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#83aef5",
+                        "on-secondary-fixed-variant": "#5d4200",
+                        "secondary": "#7b5800",
+                        "outline-variant": "#c3c6d2",
+                        "surface-bright": "#f9f9ff",
+                        "tertiary-fixed-dim": "#a4c9ff",
+                        "primary-container": "#004080",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#424750",
+                        "outline": "#737781",
+                        "on-primary-fixed-variant": "#0e4686",
+                        "on-secondary-fixed": "#271900",
+                        "inverse-on-surface": "#f0f0f6",
+                        "surface-container-high": "#e8e8ee",
+                        "tertiary": "#002c54",
+                        "primary": "#002a58",
+                        "error": "#ba1a1a",
+                        "background": "#f9f9ff",
+                        "on-background": "#1a1c20",
+                        "inverse-primary": "#a9c7ff",
+                        "surface-container-highest": "#e2e2e8",
+                        "on-primary": "#ffffff",
+                        "inverse-surface": "#2e3035",
+                        "surface": "#f9f9ff",
+                        "surface-dim": "#d9d9e0",
+                        "surface-container": "#ededf3",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed": "#001c39",
+                        "tertiary-fixed": "#d4e3ff",
+                        "surface-tint": "#305ea0",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "tertiary-container": "#004279",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed": "#ffdea6",
+                        "on-surface": "#1a1c20",
+                        "secondary-container": "#fdc34d",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#73b0ff",
+                        "on-primary-fixed": "#001b3d",
+                        "surface-variant": "#e2e2e8",
+                        "secondary-fixed-dim": "#f7bd48",
+                        "on-tertiary-fixed-variant": "#004883",
+                        "on-secondary": "#ffffff",
+                        "surface-container-low": "#f3f3f9",
+                        "on-secondary-container": "#715000",
+                        "primary-fixed": "#d6e3ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md shadow-sm">
+<nav class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<div class="text-xl font-bold tracking-tight text-[#002a58] dark:text-blue-400 font-headline">
+                Excel IIT Academy
+            </div>
+<!-- Desktop Nav -->
+<div class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 hover:text-[#004080] transition-colors font-body text-sm" href="#courses">Courses</a>
+<a class="text-slate-600 hover:text-[#004080] transition-colors font-body text-sm" href="#results">Results</a>
+<a class="text-slate-600 hover:text-[#004080] transition-colors font-body text-sm" href="#about">About Us</a>
+<a class="text-slate-600 hover:text-[#004080] transition-colors font-body text-sm" href="#contact">Faculty</a>
+<a class="bg-primary text-on-primary px-6 py-2.5 rounded-xl font-semibold scale-95 active:scale-90 transition-transform" href="#apply">
+                    Enquire Now
+                </a>
+</div>
+<!-- Mobile Toggle Placeholder -->
+<div class="md:hidden">
+<span class="material-symbols-outlined text-primary text-3xl">menu</span>
+</div>
+</nav>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center overflow-hidden bg-surface">
+<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center py-20">
+<div class="z-10">
+<span class="inline-block py-1 px-3 rounded-full bg-secondary-container text-on-secondary-container text-xs font-bold mb-6 tracking-wider uppercase">Coimbatore's Premier Coaching</span>
+<h1 class="text-5xl md:text-7xl font-headline font-extrabold text-primary leading-[1.1] tracking-tight mb-6">
+                        Your Journey to <span class="text-secondary">IIT/NEET</span> Success Starts Here
+                    </h1>
+<p class="text-lg text-on-surface-variant mb-10 max-w-lg leading-relaxed">
+                        Expert coaching for Class 11-12 students with a focus on conceptual clarity, rigorous practice, and personalized mentorship in Coimbatore.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="px-8 py-4 bg-primary text-on-primary rounded-xl font-bold text-center hover:bg-primary-container transition-colors shadow-lg" href="#apply">
+                            Enquire Now
+                        </a>
+<a class="px-8 py-4 bg-surface-container-highest text-primary rounded-xl font-bold text-center hover:bg-surface-container-high transition-colors" href="#courses">
+                            Explore Programs
+                        </a>
+</div>
+</div>
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary/5 rounded-[2rem] transform rotate-3 group-hover:rotate-1 transition-transform"></div>
+<img alt="Academic Excellence" class="relative rounded-[2rem] w-full aspect-[4/5] object-cover shadow-2xl border-white border-8" data-alt="Modern high-end classroom setting with students focused on learning, bright natural lighting, sophisticated academic atmosphere with blue accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCA-Mu6WvcQ95GjUZwz5kwYg1zuMWanJs-5yFoKzTDhSTCiFehBqL7J5XEda5GVp__yHQcUwkoDdmPBcmyP1nJlCNISHNo5nj67bv6myJkTkUu_oMqt7LXg4lC_mFY8qdGFiJDK7IYzFPflu6lzSu5uX-aZbZOnU6TNmi6rVr60v_mdRI4v5_XEzNRlb8Nr9EGZLfODw2Gl_M95M5DyaS8S0wVrSzKXN-8RjgJJQpsDacwFjM5yPgEqYtV5_J6sozRxMg-p47NvafY"/>
+<div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl max-w-[200px]">
+<p class="text-primary font-bold text-3xl">98%</p>
+<p class="text-on-surface-variant text-sm font-medium leading-tight">Student Satisfaction &amp; Success Rate</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Achievements Section -->
+<section class="py-24 bg-surface-container-low" id="results">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-headline font-extrabold text-primary mb-4">Our Achievements</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto text-lg">Student selections and achievements will be displayed here for the 2023/2024 academic cycle.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Achievement Cards in Bento Layout -->
+<div class="md:col-span-2 md:row-span-2 bg-primary p-8 rounded-3xl flex flex-col justify-end min-h-[400px] relative overflow-hidden">
+<div class="absolute top-0 right-0 p-8">
+<span class="material-symbols-outlined text-white/20 text-8xl">military_tech</span>
+</div>
+<h3 class="text-white text-3xl font-bold mb-2">NEET 2024</h3>
+<p class="text-blue-100 text-lg mb-6">Record-breaking results with top ranks in Tamil Nadu.</p>
+<div class="flex gap-4">
+<div class="bg-white/10 backdrop-blur p-4 rounded-xl border border-white/10">
+<span class="block text-white font-bold text-2xl">45+</span>
+<span class="text-blue-200 text-xs">Medical Seats</span>
+</div>
+<div class="bg-white/10 backdrop-blur p-4 rounded-xl border border-white/10">
+<span class="block text-white font-bold text-2xl">12</span>
+<span class="text-blue-200 text-xs">Top 100 Ranks</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-3xl flex flex-col justify-between hover:shadow-xl transition-shadow">
+<span class="material-symbols-outlined text-secondary text-4xl">workspace_premium</span>
+<div>
+<h3 class="text-primary font-bold text-xl mb-1">JEE Advanced</h3>
+<p class="text-on-surface-variant text-sm">Top percentile scorers joining IIT Madras and IIT Bombay.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-3xl flex flex-col justify-between hover:shadow-xl transition-shadow">
+<span class="material-symbols-outlined text-secondary text-4xl">emoji_events</span>
+<div>
+<h3 class="text-primary font-bold text-xl mb-1">KVPY Scholars</h3>
+<p class="text-on-surface-variant text-sm">Developing the next generation of scientific researchers.</p>
+</div>
+</div>
+<div class="md:col-span-2 bg-secondary-container p-8 rounded-3xl flex items-center gap-8">
+<div class="flex-1">
+<h3 class="text-on-secondary-container font-bold text-2xl mb-2">2023 Recap</h3>
+<p class="text-on-secondary-container/80 text-sm">A year of unparalleled academic excellence and consistent growth across all domains.</p>
+</div>
+<span class="material-symbols-outlined text-on-secondary-container/30 text-6xl">analytics</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Courses Section -->
+<section class="py-24 bg-white" id="courses">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div class="max-w-2xl">
+<h2 class="text-4xl font-headline font-extrabold text-primary mb-4">Preparation Programs</h2>
+<p class="text-on-surface-variant text-lg">Meticulously designed curriculum to bridge the gap between school board exams and national competitive assessments.</p>
+</div>
+<div class="hidden md:block">
+<span class="material-symbols-outlined text-primary/10 text-9xl">menu_book</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- JEE Card -->
+<div class="group bg-surface-container-low p-8 rounded-[2rem] hover:bg-primary transition-colors duration-500">
+<div class="bg-white w-16 h-16 rounded-2xl flex items-center justify-center mb-8 shadow-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl">functions</span>
+</div>
+<h3 class="text-2xl font-bold text-primary group-hover:text-white mb-4 transition-colors">JEE Preparation</h3>
+<p class="text-on-surface-variant group-hover:text-blue-100 mb-8 leading-relaxed transition-colors">Comprehensive training for JEE Main &amp; Advanced with a focus on complex problem-solving and speed.</p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-3 text-sm text-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-lg">check_circle</span> Advanced Concept Mapping
+                            </li>
+<li class="flex items-center gap-3 text-sm text-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-lg">check_circle</span> Weekly Mock Tests
+                            </li>
+</ul>
+<button class="w-full py-4 border-2 border-primary group-hover:border-white text-primary group-hover:text-white font-bold rounded-xl transition-all">Learn More</button>
+</div>
+<!-- NEET Card -->
+<div class="group bg-surface-container-low p-8 rounded-[2rem] hover:bg-primary transition-colors duration-500">
+<div class="bg-white w-16 h-16 rounded-2xl flex items-center justify-center mb-8 shadow-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl">biotech</span>
+</div>
+<h3 class="text-2xl font-bold text-primary group-hover:text-white mb-4 transition-colors">NEET Preparation</h3>
+<p class="text-on-surface-variant group-hover:text-blue-100 mb-8 leading-relaxed transition-colors">Intensive medical entrance coaching covering NCERT depth and applied Biology/Physics/Chemistry.</p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-3 text-sm text-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-lg">check_circle</span> NCERT Centric Approach
+                            </li>
+<li class="flex items-center gap-3 text-sm text-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-lg">check_circle</span> Error Analysis Sessions
+                            </li>
+</ul>
+<button class="w-full py-4 border-2 border-primary group-hover:border-white text-primary group-hover:text-white font-bold rounded-xl transition-all">Learn More</button>
+</div>
+<!-- Foundation Card -->
+<div class="group bg-surface-container-low p-8 rounded-[2rem] hover:bg-primary transition-colors duration-500">
+<div class="bg-white w-16 h-16 rounded-2xl flex items-center justify-center mb-8 shadow-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl">architecture</span>
+</div>
+<h3 class="text-2xl font-bold text-primary group-hover:text-white mb-4 transition-colors">Foundation Courses</h3>
+<p class="text-on-surface-variant group-hover:text-blue-100 mb-8 leading-relaxed transition-colors">Targeted at Class 8-10 students to build the analytical mindset required for competitive exams.</p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-3 text-sm text-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-lg">check_circle</span> Analytical Thinking Skills
+                            </li>
+<li class="flex items-center gap-3 text-sm text-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-lg">check_circle</span> NTSE &amp; Olympiad Focus
+                            </li>
+</ul>
+<button class="w-full py-4 border-2 border-primary group-hover:border-white text-primary group-hover:text-white font-bold rounded-xl transition-all">Learn More</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Batch Details -->
+<section class="py-24 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-6">
+<div class="bg-primary rounded-[3rem] overflow-hidden shadow-2xl flex flex-col lg:flex-row">
+<div class="lg:w-1/3 p-12 lg:p-16 flex flex-col justify-center bg-tertiary">
+<h2 class="text-white text-3xl font-headline font-bold mb-6">Upcoming Batch Details</h2>
+<p class="text-blue-100 mb-8">Limited seats per batch to ensure personalized attention and optimal learning outcomes.</p>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary-container">calendar_today</span>
+<span class="text-white font-medium">New Batch starts Every Monday</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary-container">group_work</span>
+<span class="text-white font-medium">Max 25 Students per Batch</span>
+</div>
+</div>
+</div>
+<div class="lg:w-2/3 p-6 lg:p-16 overflow-x-auto">
+<table class="w-full text-left text-white border-separate border-spacing-y-4">
+<thead>
+<tr class="text-blue-200 uppercase text-xs tracking-widest">
+<th class="pb-4 px-4 font-semibold">Batch Name</th>
+<th class="pb-4 px-4 font-semibold">Type</th>
+<th class="pb-4 px-4 font-semibold">Timings</th>
+<th class="pb-4 px-4 font-semibold">Duration</th>
+</tr>
+</thead>
+<tbody>
+<tr class="bg-white/5 hover:bg-white/10 transition-colors rounded-xl">
+<td class="py-6 px-4 font-bold rounded-l-2xl">Excel Regular</td>
+<td class="py-6 px-4">Weekday</td>
+<td class="py-6 px-4 italic">04:30 PM - 07:30 PM</td>
+<td class="py-6 px-4 rounded-r-2xl">1 Year / 2 Years</td>
+</tr>
+<tr class="bg-white/5 hover:bg-white/10 transition-colors rounded-xl">
+<td class="py-6 px-4 font-bold rounded-l-2xl">Elite Weekend</td>
+<td class="py-6 px-4">Weekend</td>
+<td class="py-6 px-4 italic">09:30 AM - 04:30 PM</td>
+<td class="py-6 px-4 rounded-r-2xl">2 Years</td>
+</tr>
+<tr class="bg-white/5 hover:bg-white/10 transition-colors rounded-xl">
+<td class="py-6 px-4 font-bold rounded-l-2xl">Crash Course</td>
+<td class="py-6 px-4">Intensive</td>
+<td class="py-6 px-4 italic">09:00 AM - 05:00 PM</td>
+<td class="py-6 px-4 rounded-r-2xl">45 Days</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="py-24 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="text-center md:text-left">
+<div class="text-secondary mb-4">
+<span class="material-symbols-outlined text-5xl" style="font-variation-settings: 'FILL' 1;">groups</span>
+</div>
+<h4 class="text-primary font-bold text-xl mb-3">Experienced Faculty</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">Mentorship from subject matter experts with 15+ years in competitive coaching.</p>
+</div>
+<div class="text-center md:text-left">
+<div class="text-secondary mb-4">
+<span class="material-symbols-outlined text-5xl" style="font-variation-settings: 'FILL' 1;">trending_up</span>
+</div>
+<h4 class="text-primary font-bold text-xl mb-3">Proven Results Approach</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">Data-driven testing and analysis to identify and bridge knowledge gaps.</p>
+</div>
+<div class="text-center md:text-left">
+<div class="text-secondary mb-4">
+<span class="material-symbols-outlined text-5xl" style="font-variation-settings: 'FILL' 1;">account_tree</span>
+</div>
+<h4 class="text-primary font-bold text-xl mb-3">Structured Curriculum</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">Seamlessly integrated study material that aligns board prep with JEE/NEET.</p>
+</div>
+<div class="text-center md:text-left">
+<div class="text-secondary mb-4">
+<span class="material-symbols-outlined text-5xl" style="font-variation-settings: 'FILL' 1;">psychology</span>
+</div>
+<h4 class="text-primary font-bold text-xl mb-3">Personal Attention</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">Small batch sizes ensuring every student gets their doubts clarified instantly.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-24 bg-surface-container-low overflow-hidden" id="about">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col md:flex-row gap-16 items-center">
+<div class="flex-1 relative">
+<img alt="About Excel IIT" class="rounded-[3rem] w-full aspect-video md:aspect-square object-cover shadow-xl" data-alt="Academic campus building or library interior representing heritage and excellence, sunlight filtering through windows, premium collegiate atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6WRUV_upnbWiftXWGiatqUNgNGH3bvIbT__uu12pGQc9iFmJ5eQHiufJstHwHTtRxh0wOS3E5evCQd6Xg2tm3eoFlxlS1Ys59QGU0md-YvVYVrUO5BFQSdP0FLeeU21G5Ax879kvgr9wWGC4p-7sqq3iwSGpIbKsE03je0G-Bz4ypWz5OeEMIQ2eRIzYBd6l7rU7BCkhLNc5_SqE7DtHbYAFcyNEfercotGTM6UNonqJWkYsdxssjAw2-PkUxG3CC6NKw4-a5P38"/>
+<div class="absolute -top-10 -right-10 bg-white/30 backdrop-blur-xl border border-white/20 p-8 rounded-full hidden lg:block">
+<p class="text-primary font-bold text-center">
+<span class="text-5xl block">8+</span>
+<span class="text-xs uppercase tracking-widest">Years of Trust</span>
+</p>
+</div>
+</div>
+<div class="flex-1">
+<h2 class="text-4xl font-headline font-extrabold text-primary mb-6">Established in 2016</h2>
+<p class="text-lg text-on-surface mb-6 leading-relaxed">
+                            Excel IIT Academy was founded with a single mission: to provide the highest quality technical and medical entrance coaching to students in Coimbatore. 
+                        </p>
+<p class="text-on-surface-variant mb-8">
+                            Over the years, we have grown from a small cohort to a powerhouse of results, supported by 5-8 dedicated expert staff members. Our commitment to local students ensures they don't have to leave the city to find world-class mentorship.
+                        </p>
+<div class="grid grid-cols-2 gap-6">
+<div class="p-6 bg-white rounded-2xl">
+<h5 class="text-secondary font-bold text-2xl mb-1">500+</h5>
+<p class="text-on-surface-variant text-xs">Total Selections</p>
+</div>
+<div class="p-6 bg-white rounded-2xl">
+<h5 class="text-secondary font-bold text-2xl mb-1">Coimbatore</h5>
+<p class="text-on-surface-variant text-xs">Home Campus</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Admission/Registration Form -->
+<section class="py-24 bg-white" id="apply">
+<div class="max-w-3xl mx-auto px-6">
+<div class="bg-surface-container-low rounded-[2.5rem] p-8 md:p-16 shadow-inner">
+<div class="text-center mb-10">
+<h2 class="text-3xl font-headline font-extrabold text-primary mb-4">Start Your Admission</h2>
+<p class="text-on-surface-variant">Register for an entrance test or counseling session.</p>
+</div>
+<form class="space-y-6">
+<div>
+<label class="block text-sm font-semibold text-primary mb-2">Full Name</label>
+<input class="w-full px-6 py-4 rounded-xl bg-surface-container-lowest border-0 focus:ring-2 focus:ring-primary placeholder:text-slate-400" placeholder="Enter your name" type="text"/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-semibold text-primary mb-2">Phone Number</label>
+<input class="w-full px-6 py-4 rounded-xl bg-surface-container-lowest border-0 focus:ring-2 focus:ring-primary" placeholder="+91" type="tel"/>
+</div>
+<div>
+<label class="block text-sm font-semibold text-primary mb-2">Preferred Course</label>
+<select class="w-full px-6 py-4 rounded-xl bg-surface-container-lowest border-0 focus:ring-2 focus:ring-primary">
+<option>JEE Main / Advanced</option>
+<option>NEET Preparation</option>
+<option>Foundation (8th-10th)</option>
+</select>
+</div>
+</div>
+<button class="w-full py-5 bg-primary text-white font-bold rounded-xl hover:bg-primary-container transition-all shadow-lg active:scale-95" type="submit">
+                            Apply Now
+                        </button>
+</form>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-24 bg-surface" id="contact">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid md:grid-cols-2 gap-16">
+<div>
+<h2 class="text-4xl font-headline font-extrabold text-primary mb-8">Get in Touch</h2>
+<div class="space-y-8">
+<div class="flex gap-6">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">location_on</span>
+</div>
+<div>
+<h5 class="font-bold text-primary mb-1">Our Location</h5>
+<p class="text-on-surface-variant">Race Course, Coimbatore, Tamil Nadu - 641018</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">call</span>
+</div>
+<div>
+<h5 class="font-bold text-primary mb-1">Call Us</h5>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="tel:+919543012340">+91 95430 12340</a>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">alternate_email</span>
+</div>
+<div>
+<h5 class="font-bold text-primary mb-1">Follow Us</h5>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">@exceliitcbe</a>
+</div>
+</div>
+</div>
+</div>
+<div class="h-[400px] bg-surface-container-highest rounded-3xl overflow-hidden shadow-lg border-4 border-white">
+<!-- Map Placeholder -->
+<div class="w-full h-full grayscale opacity-70 flex items-center justify-center bg-slate-200">
+<img alt="Map Location" class="w-full h-full object-cover" data-alt="Stylized map of Coimbatore city center with high-end aesthetic, showing Race Course area markers and academic district details" data-location="Coimbatore" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA31oufNS6uJjuYqBdce1FpucYZPzUY8rQySagTJbSUd99VdtNruoJzoXPZw4HdVF8NvCPG0IR_HIQ9rkmqWzG2mz7BIdzRwrEJdhPlinbeCg3ZbMU2uJvRO8cQbAoqMXqQmD_Y6IHCl_eY9TMqW22qW-bS9ZNhtD-nTiQw9LWucwPfGLq7gj6WHCQDVA5NF00n9hbXTkIOY4kJw-e6tc_3O7-6jn3azLjO75UrCOk4vHhRDO92H8HLs1XT_-sk8hRBFK3s77iD3NE"/>
+<div class="absolute bg-white px-6 py-3 rounded-full shadow-lg text-primary font-bold">Open in Google Maps</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-24 bg-primary text-center">
+<div class="max-w-4xl mx-auto px-6">
+<h2 class="text-4xl md:text-5xl font-headline font-bold text-white mb-8">Start Your Journey to IIT / NEET Success</h2>
+<a class="inline-block px-10 py-5 bg-secondary-container text-on-secondary-container font-extrabold text-lg rounded-2xl hover:scale-105 active:scale-95 transition-all shadow-xl" href="#apply">
+                    Register for Counseling Today
+                </a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#002c54] dark:bg-slate-950 w-full py-12">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 px-6 max-w-7xl mx-auto">
+<div>
+<div class="text-lg font-manrope font-bold text-white mb-4">Excel IIT Academy</div>
+<p class="text-slate-300 text-sm leading-relaxed">
+                    Excellence in coaching since 2016. Empowering students to conquer national entrance exams with confidence and clarity.
+                </p>
+</div>
+<div>
+<h5 class="text-white font-bold mb-4">Quick Links</h5>
+<ul class="space-y-2 text-sm">
+<li><a class="text-slate-300 hover:text-white transition-colors" href="#courses">Courses</a></li>
+<li><a class="text-slate-300 hover:text-white transition-colors" href="#results">Results</a></li>
+<li><a class="text-slate-300 hover:text-white transition-colors" href="#about">About Us</a></li>
+<li><a class="text-slate-300 hover:text-white transition-colors" href="#contact">Contact Us</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-white font-bold mb-4">Resources</h5>
+<ul class="space-y-2 text-sm">
+<li><a class="text-slate-300 hover:text-white transition-colors" href="#">Test Series</a></li>
+<li><a class="text-slate-300 hover:text-white transition-colors" href="#">Free Counseling</a></li>
+<li><a class="text-slate-300 hover:text-white transition-colors" href="#">Student Login</a></li>
+<li><a class="text-slate-300 hover:text-white transition-colors" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-white font-bold mb-4">Newsletter</h5>
+<p class="text-slate-300 text-xs mb-4">Get updates on important exam dates and study tips.</p>
+<div class="flex rounded-lg overflow-hidden">
+<input class="bg-white/10 border-0 text-white text-xs px-4 flex-1" placeholder="Email address" type="email"/>
+<button class="bg-secondary px-4 py-2 text-white font-bold text-xs">Join</button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-6 pt-12 mt-12 border-t border-white/10">
+<p class="text-slate-300 text-sm text-center">© 2024 Excel IIT Academy. All rights reserved.</p>
+</div>
+</footer>
+<!-- SideNavBar (WhatsApp Support) -->
+<a class="fixed bottom-8 right-8 z-50 animate-bounce hover:scale-110 transition-transform bg-[#25D366] p-4 rounded-full text-white shadow-xl flex items-center gap-3" href="https://wa.me/919543012340" target="_blank">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+<span class="font-bold text-sm hidden md:inline">WhatsApp Support</span>
+</a>
+<!-- Mobile Navigation Shell (BottomNavBar) -->
+<div class="md:hidden fixed bottom-0 left-0 w-full bg-white/95 backdrop-blur shadow-[0_-4px_12px_rgba(0,0,0,0.05)] grid grid-cols-4 py-3 z-50">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-bold">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#courses">
+<span class="material-symbols-outlined">school</span>
+<span class="text-[10px] font-bold">Courses</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#results">
+<span class="material-symbols-outlined">grade</span>
+<span class="text-[10px] font-bold">Results</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="tel:+919543012340">
+<span class="material-symbols-outlined">call</span>
+<span class="text-[10px] font-bold">Call</span>
+</a>
+</div>
+</body></html>
